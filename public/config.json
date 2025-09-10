@@ -1,0 +1,115 @@
+{
+  "hostServer": "yourHost",
+  "applicationAlias": "yourApp",
+  "pegaInfinityVersion": "25.1.0",
+  "backgroundColor": "#f0f4f8",
+  "logoSrc": "https://www.labb.ltd/hs-fs/hubfs/Labb%20Dark%20Blue%20Logo-RGB-1.png?width=498&height=210&name=Labb%20Dark%20Blue%20Logo-RGB-1.png",
+  "webSocket": {
+    "baseUrl": "wss://demo.labb.live",
+    "path": "/ws/customer"
+  },
+  "channels": {
+    "sms": {
+      "title": "Messaging",
+      "subtitle": "Customer Services",
+      "type": "sms",
+      "icon": "chat_bubble_outline",
+      "color": "#000000",
+      "notificationIcon": "/icons/sms-icon.svg",
+      "visible": true
+    },
+    "email": {
+      "title": "Email",
+      "subtitle": "Inbox",
+      "type": "email",
+      "icon": "mail_outline",
+      "color": "#ef4444",
+      "notificationIcon": "/icons/email-icon.svg",
+      "visible": true
+    },
+    "agent": {
+      "title": "Agent",
+      "subtitle": "Generative AI",
+      "type": "agent",
+      "icon": "smart_toy",
+      "color": "#a855f7",
+      "visible": true
+    },
+    "browser": {
+      "title": "Browser",
+      "subtitle": "Pega Web",
+      "type": "browser",
+      "url": "https://www.labb.ai",
+      "icon": "web",
+      "color": "#1e3a8a",
+      "visible": true
+    },
+    "live": {
+      "title": "Live",
+      "subtitle": "Video Feed",
+      "type": "live",
+      "icon": "play_arrow",
+      "color": "#22c55e",
+      "visible": true
+    },
+    "call": {
+      "title": "Call",
+      "subtitle": "Active Call",
+      "type": "call",
+      "icon": "call",
+      "color": "#34c759",
+      "contacts": [
+        { "name": "Alice", "number": "555-0101", "img": "/avatars/alice.jpg" },
+        { "name": "Bob", "number": "555-0102", "img": "/avatars/bob.jpg" },
+        { "name": "Charlie", "number": "555-0103", "img": "/avatars/charlie.jpg" }
+      ],
+      "visible": true
+    },
+    "calendar": {
+      "title": "Calendar",
+      "subtitle": "My Calendar",
+      "type": "calendar",
+      "icon": "calendar_today",
+      "color": "#ff3b30",
+      "visible": true
+    },
+    "app": {
+      "title": "App",
+      "subtitle": "iFrame App",
+      "type": "app",
+      "icon": "apps",
+      "color": "rgb(4,20,44)",
+      "url": "https://www.labb.ai",
+      "splashScreenImage": "https://www.labb.ltd/hs-fs/hubfs/Labb%20White%20Logo-RGB-1.png?width=498&height=210&name=Labb%20White%20Logo-RGB-1.png",
+      "splashScreenText": "",
+      "visible": true
+    }
+  },
+  "employee": {
+    "src": "https://www.labb.ai"
+  },
+  "defaultMessages": [
+    { "sender": "other", "text": "Hi Rob, checking on the project status." },
+    { "sender": "me", "text": "Hey! Moving along well." }
+  ],
+  "defaultEmails": [
+    {
+      "id": "email-1",
+      "sender": { "name": "Sarah Collins" },
+      "subject": "Project Alpha Update",
+      "date": "2025-08-28T15:30:00Z",
+      "body": "Hi Team,<br><br>Please find the attached document for your review. The latest updates address the feedback from the last sprint.<br><br><b>Next Steps:</b> Please provide feedback by EOD Friday.<br><br>Best,<br>Sarah",
+      "attachments": [
+        { "name": "Project-Alpha-Brief-v2.pdf", "url": "/attachments/Project-Alpha-Brief-v2.pdf" }
+      ]
+    },
+    {
+      "id": "email-2",
+      "sender": { "name": "Pega Notifications" },
+      "subject": "Your case C-123 has been resolved",
+      "date": "2025-08-28T16:45:00Z",
+      "body": "Dear Rob,<br><br>The case <b>C-123</b> regarding \"Onboarding Automation\" has been reviewed and resolved. You can view the details in your portal by clicking <a href='#' class='text-blue-600'>here</a>.<br><br>Thank you.",
+      "attachments": []
+    }
+  ]
+}
